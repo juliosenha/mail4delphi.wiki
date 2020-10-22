@@ -1,0 +1,1 @@
+[Required] You need to have the libeay32.dll and ssleay32.dll dynamic library files.
